@@ -1,0 +1,5 @@
+## À quoi peut servir la NFC?
+
+La principale utilisation, à laquelle les gens pensent, est le paiement. Les Cartes bancaires sans contact sont de plus en plus fréquentes et un téléphone NFC peut agir comme telle. Cela signifie que lorsque vous êtes dans un magasin et prêts à payer, plutôt que de sortir votre carte de crédit standard vous pouvez mettre votre téléphone à proximité du «lecteur» et effectuer le paiement.
+La seconde utilisation qui est fréquemment évoquée, après le paiement, est le contrôle d'accès sécurisé. Beaucoup de bureaux et d'espaces publics possèdent des lecteurs sans contact qui gardent les portes verrouillées et les personnes autorisées peuvent utiliser une carte d’accès pour ouvrir la porte. Encore une fois le téléphone NFC peut jouer le rôle de la carte d’accès et vous ouvrir les portes, quand il est évidemment placé dans le champ (F NFC) du lecteur.
+Ceci étant dit, la NFC offre beaucoup de possibilités d’utilisation, nous en avons fait pour vous une liste non exhaustive ici.
