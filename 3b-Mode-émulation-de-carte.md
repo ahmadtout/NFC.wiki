@@ -4,3 +4,7 @@ Le terminal mobile fonctionne comme une carte sans contact. La carte SIM du port
 ### Exemples d'utilisations :
 Paiement sans contact.
 Gestion des coupons de réduction ou des points de fidélité dans un magasin.
+
+![tap2pay](http://www.auditap2pay.com/images/video/v1.jpg)
+
+![paypass](https://community.sprint.com/baw/servlet/JiveServlet/showImage/38-3187-21506/Google+Wallet+2.jpg)
