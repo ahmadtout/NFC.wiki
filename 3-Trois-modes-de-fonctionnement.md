@@ -1,3 +1,3 @@
-### Mode émulation de carte
-### Mode lecteur
-### Mode peer to peer
+### a- Mode émulation de carte
+### b- Mode lecteur
+### c- Mode peer to peer
