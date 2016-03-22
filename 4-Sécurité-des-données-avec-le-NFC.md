@@ -5,3 +5,5 @@ Le respect de normes (14443 et FeliCa) utilisant des algorithmes de chiffrement 
 La courte distance de communication entre les appareils, qui réduit fortement le risque de vol des données.
 
 ![Sec](http://www.mer-group.com/wp-content/uploads/2013/11/Information-Security-tab.png)
+
+[https://lejournal.cnrs.fr/articles/le-paiement-sans-contact-nest-pas-sans-risque](Article)
